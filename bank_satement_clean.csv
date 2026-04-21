@@ -1,0 +1,15 @@
+date,description,source_file,transaction_type,is_valid
+1900-03-01,Opening Balance,.\bank_statement.pdf,CREDIT,True
+1900-03-02,UPIPHONEPEGrocery Store,.\bank_statement.pdf,CREDIT,True
+1900-03-04,NEFTSalary Credit  ABC Corp,.\bank_statement.pdf,CREDIT,True
+1900-03-05,ATM Withdrawal  CP Branch,.\bank_statement.pdf,CREDIT,True
+1900-03-07,IMPSRent Payment  R Verma,.\bank_statement.pdf,CREDIT,True
+1900-03-10,UPIGPAYAmazonin,.\bank_statement.pdf,CREDIT,True
+1900-03-12,NEFTFD Interest Credit,.\bank_statement.pdf,CREDIT,True
+1900-03-14,Bill PayElectricity  BSES,.\bank_statement.pdf,CREDIT,True
+1900-03-18,UPIPAYTMZomato,.\bank_statement.pdf,CREDIT,True
+1900-03-20,IMPSTransfer  S Kumar,.\bank_statement.pdf,CREDIT,True
+1900-03-22,UPIPHONEPEFlipkart,.\bank_statement.pdf,CREDIT,True
+1900-03-25,NEFTFreelance Income,.\bank_statement.pdf,CREDIT,True
+1900-03-28,NACHLIC Premium,.\bank_statement.pdf,CREDIT,True
+1900-03-31,Closing Balance,.\bank_statement.pdf,CREDIT,True
