@@ -8,13 +8,13 @@ from datetime import datetime
 
 
 #_______File________#
-input_folder = "."
+input_folder = "Record-of-banking-statement-pipeline"
 
 #________DB_SETUP_________#
 conn = mysql.connector.connect(
     host = "localhost",
     user = "root",
-    password = "Tanishq07@"
+    password = "12345678"
     # database = "name"
 )
 cursor = conn.cursor()
@@ -218,8 +218,10 @@ def generategold():
 def run_pipeline():
     create_table()
 
+    print(os.listdir(input_folder))
+
     for file in os.listdir(input_folder):
-        if file.endswith(".csv") or file.endswith(".pdf"):
+        if (file.endswith(".csv") and "clean" not in file) or file.endswith(".pdf"):
             filepath = os.path.join(input_folder, file)
             processfile(filepath)
 
